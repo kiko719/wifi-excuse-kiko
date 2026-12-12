@@ -8,8 +8,8 @@ only; writes one line, no trailing newline.
 import os
 
 LINE = (
-    "I'm not down, I'm on strike: 63 devices, one blinking light, and "
-    "nobody has dusted me since the router before me died."
+    "I'm not down, I'm on strike: 63 devices, one blinking picket "
+    "light, and nobody has dusted me since the router before me died."
 )
 MAX_CHARS = 200
 OUTPUT_PATH = "/output/entry.txt"
