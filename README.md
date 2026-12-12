@@ -8,9 +8,9 @@ Entry for the make.fun bounty [The Funniest One-Line Excuse Your Wi-Fi Gave for 
 
 The router is not down, it is on strike — overworked, blinking, and undusted since its predecessor died on the job:
 
-> I'm not down, I'm on strike: 63 devices, one blinking light, and nobody has dusted me since the router before me died.
+> I'm not down, I'm on strike: 63 devices, one blinking picket light, and nobody has dusted me since the router before me died.
 
-That line is 118 characters.
+That line is 125 characters.
 
 ## Run it
 
